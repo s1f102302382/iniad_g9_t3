@@ -1,0 +1,8 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+@theme {
+  --color-primary-light-300: #9c877f;
+  --color-primary-light-500: #5c4023;
+  --color-primary-light-700: #967259;
+}
